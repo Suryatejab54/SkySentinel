@@ -1,0 +1,4 @@
+-r requirements.txt
+# Local object detection. Large (pulls in PyTorch); not needed for the demo
+# and not recommended on free hosting.
+ultralytics>=8.3

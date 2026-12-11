@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+*.db
+.env
+.streamlit/secrets.toml
+*.pt
+*.zip
+.DS_Store
+.claude/
+
+# Assignment materials are confidential: never publish them.
+FlytBase*.pdf
+CLAUDE_MASTER_PROMPT.md
+README_FIRST.md
